@@ -95,8 +95,8 @@ elif page == "My Career Profile":
         save_data(db)
         st.success("Profile saved.")
 
-    st.markdown("### CV analyzer")
-       uploaded = st.file_uploader("Upload your CV (PDF, DOCX or TXT)", type=["pdf","txt","docx"])
+        st.markdown("### CV analyzer")
+    uploaded = st.file_uploader("Upload your CV (PDF, DOCX or TXT)", type=["pdf","txt","docx"])
     if uploaded and st.button("Analyze CV", type="primary"):
         try:
                        raw = extract_cv_text(uploaded.getvalue(), uploaded.name)
